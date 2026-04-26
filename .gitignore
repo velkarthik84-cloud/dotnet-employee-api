@@ -1,0 +1,9 @@
+bin/
+obj/
+*.user
+.vs/
+.vscode/
+appsettings.json
+appsettings.Development.json
+*.db
+Migrations/
